@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/aayaann-kausar-8b2813344/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://ak-portfolio-website-two.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://https://aayaannk.vercel.app//"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="#selected-work"><strong>Explore the work ↓</strong></a>
 </p>
 <p align="center">
