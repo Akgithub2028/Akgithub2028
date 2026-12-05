@@ -22,7 +22,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/aayaann-kausar-8b2813344/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://https://aayaannk.vercel.app//"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://https://aayaannk.vercel.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="#selected-work"><strong>Explore the work ↓</strong></a>
 </p>
 <p align="center">
@@ -161,5 +161,5 @@ My work connects model behaviour, application engineering, and the systems that 
 
 <p align="center">
   <strong>Interested in model research or building AI systems?</strong><br>
-  <a href="https://linkedin.com/in/aayaann-kausar-8b2813344/">Connect on LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://aayaannk.vercel.app//">Visit my portfolio ↗</a>
+  <a href="https://linkedin.com/in/aayaann-kausar-8b2813344/">Connect on LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://aayaannk.vercel.app/">Visit my portfolio ↗</a>
 </p>
